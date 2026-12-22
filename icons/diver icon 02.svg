@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="女性ダイバーアイコン">
+  
+  <path d="M168 128 C96 128, 56 178, 54 248 C52 292, 68 332, 84 350 C96 322, 114 298, 138 280 C130 232, 146 178, 168 128 Z" fill="#000" />
+
+  
+  <path d="M196 322 L316 322 L316 356 C316 370, 326 378, 342 384 C412 406, 452 434, 452 468 C452 490, 384 504, 256 504 C128 504, 60 490, 60 468 C60 434, 100 406, 170 384 C186 378, 196 370, 196 356 Z" fill="#000" />
+  
+  <rect x="208" y="308" width="96" height="44" fill="#fff" />
+  
+  <path d="M126 392 L166 382 L166 490 L126 482 Z" fill="#fff" />
+  <path d="M346 382 L386 392 L386 482 L346 490 Z" fill="#fff" />
+
+  
+  <path d="M166 184 C166 254, 198 312, 256 312 C314 312, 346 254, 346 184 Z" fill="#fff" stroke="#000" stroke-width="18" stroke-linejoin="round" />
+
+  
+  <path d="M150 186 C132 106, 172 28, 256 28 C340 28, 380 106, 362 186 C348 164, 322 146, 286 142 C248 138, 212 146, 184 166 C170 176, 158 184, 150 186 Z" fill="#000" />
+  
+  <path d="M174 146 C204 114, 252 102, 304 112 C264 116, 228 128, 198 150 Z" fill="#fff" />
+
+  
+  <path d="M148 176 C148 150, 170 134, 200 134 L312 134 C342 134, 364 150, 364 176 L364 212 C364 242, 340 260, 308 260 C284 260, 270 248, 256 232 C242 248, 228 260, 204 260 C172 260, 148 242, 148 212 Z" fill="#fff" stroke="#000" stroke-width="20" stroke-linejoin="round" />
+  
+  <path d="M174 182 C174 166, 186 158, 204 158 L308 158 C326 158, 338 166, 338 182 L338 208 C338 224, 324 236, 304 236 C284 236, 270 222, 256 206 C242 222, 228 236, 208 236 C188 236, 174 224, 174 208 Z" fill="#fff" stroke="#000" stroke-width="14" stroke-linejoin="round" />
+
+  
+  <path d="M294 294 L356 294 C394 294, 412 272, 412 230 L412 40" fill="none" stroke="#000" stroke-width="48" stroke-linecap="square" stroke-linejoin="round" />
+  <path d="M294 294 L356 294 C394 294, 412 272, 412 230 L412 52" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="square" stroke-linejoin="round" />
+
+  
+  <circle cx="256" cy="294" r="46" fill="#000" />
+  <circle cx="256" cy="294" r="28" fill="#fff" />
+  <circle cx="256" cy="294" r="12" fill="#000" />
+</svg>
